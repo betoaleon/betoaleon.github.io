@@ -1,4 +1,4 @@
-# strahlenguy.github.io
+# betoaleon.github.io
 
 Sitio personal de Alberto León (Beto). El encabezado es un terrario: agentes con energía que se agota buscan comida, y sus redes (5→4→2) evolucionan mientras la página está abierta. La aptitud es el tiempo que sobreviven.
 

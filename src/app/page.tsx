@@ -42,7 +42,7 @@ export default function Home() {
           </p>
           <p className="links">
             <span>
-              <a href="https://github.com/strahlenguy" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/betoaleon" target="_blank" rel="noopener noreferrer">
                 github
               </a>
             </span>
